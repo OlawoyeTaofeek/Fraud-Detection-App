@@ -1,3 +1,0 @@
-def greet(name0)
-return f "hello, {wale}! "
-print (greet ("wale"))"
